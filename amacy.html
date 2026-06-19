@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amacy | Modern Digital Solutions</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #111827;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      color: #38bdf8;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: #38bdf8;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin-top: 15px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      background: #38bdf8;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 80px 10%;
+    }
+
+    .section h3 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #38bdf8;
+      font-size: 2rem;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1f2937;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    input, textarea {
+      width: 80%;
+      max-width: 500px;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>AMACY</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Build the Future with Amacy</h2>
+    <p>We create modern digital solutions, stunning websites, and powerful brand experiences for businesses worldwide.</p>
+    <button class="btn" onclick="scrollToContact()">Get Started</button>
+  </section>
+
+  <section id="services" class="section">
+    <h3>Our Services</h3>
+    <div class="services">
+      <div class="card">
+        <h4>Web Development</h4>
+        <p>Modern, fast and responsive websites tailored for your business.</p>
+      </div>
+      <div class="card">
+        <h4>UI/UX Design</h4>
+        <p>Beautiful and user-friendly designs that convert visitors into customers.</p>
+      </div>
+      <div class="card">
+        <h4>Branding</h4>
+        <p>We help you build a strong and memorable brand identity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <h3>Sample Projects</h3>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="project1">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="project2">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="project3">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="project4">
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h3>Contact Us</h3>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea rows="5" placeholder="Your Message"></textarea><br>
+    <button class="btn">Send Message</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Amacy. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToContact() {
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+
+</body>
+</html>
